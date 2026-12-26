@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont1
-          image: shaikmustafa/phpapp:appimage
+          image: krishn23/k8s2:app
           ports:
             - containerPort: 80
 
